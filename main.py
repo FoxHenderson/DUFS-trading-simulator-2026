@@ -23,8 +23,8 @@ logging.basicConfig(
 )
 
 # Constants
-POSITION_LIMIT = 40
-MAX_TICKS = 1500
+POSITION_LIMIT = 80
+MAX_TICKS = 5000
 
 
 def import_trader(file_path: str) -> type:
